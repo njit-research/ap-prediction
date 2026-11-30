@@ -673,9 +673,9 @@
   },
   {
     "target_timestamp_utc": "2026-11-30T04:00:00Z",
-    "ap30": 9.8,
+    "ap30": 9.3,
     "lower": 0.0,
-    "upper": 34.5,
+    "upper": 34.1,
     "status": "ok"
   }
 ]
