@@ -676,6 +676,6 @@
     "ap30": 2.3,
     "lower": 0.0,
     "upper": 27.0,
-    "status": "imputed"
+    "status": "ok"
   }
 ]
