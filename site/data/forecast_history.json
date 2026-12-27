@@ -1,12 +1,5 @@
 [
   {
-    "target_timestamp_utc": "2026-12-25T09:00:00Z",
-    "ap30": 12.9,
-    "lower": 0.0,
-    "upper": 38.1,
-    "status": "ok"
-  },
-  {
     "target_timestamp_utc": "2026-12-25T09:30:00Z",
     "ap30": 23.4,
     "lower": 0.0,
@@ -676,6 +669,13 @@
     "ap30": 4.9,
     "lower": 0.0,
     "upper": 29.6,
+    "status": "ok"
+  },
+  {
+    "target_timestamp_utc": "2026-12-27T09:30:00Z",
+    "ap30": 2.8,
+    "lower": 0.0,
+    "upper": 27.5,
     "status": "ok"
   }
 ]
