@@ -1,7 +1,7 @@
 {
   "status": "warn",
   "last_success_utc": "2026-12-31T12:59:47Z",
-  "last_attempt_utc": "2027-01-01T15:00:59Z",
+  "last_attempt_utc": "2027-01-01T15:15:37Z",
   "last_error": {
     "code": 2,
     "message": "Upstream feed unreachable — waiting for next cycle."
